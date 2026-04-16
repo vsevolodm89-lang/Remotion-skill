@@ -1,0 +1,6 @@
+---
+description: 3-я строка заголовка през — Segoe Script (RU)
+alwaysApply: true
+---
+
+Remotion `E:\Cursor\APPS\Remotion`: для **русских** мини-през (`RuCleverenceMini`, `Wh15RuMini`) третья строка заголовка — **Segoe Script** через `line3FontFamily={CLEVERENCE_TYPOGRAPHY.fontFamilyCalligraphyRu}`. EN-презы — дефолт `fontFamilyCalligraphy` (Brush Script MT), без Segoe Script.

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+openab-tools/
+openab-venv/
+
+# Third-party tools (installed externally, not committed)
+.tools/
+playwright-browsers/
+motion-canvas-playground/
+
+# Previous bot attempt (starting over)
+telegram-remotion-bot/
+
+# Remotion build outputs
+out/
+.remotion/
+dist/
+build/
+
+# Video/audio files (too large for git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+TELEGRAM_INBOX.md
+
+# Python cache (from .tools if re-added accidentally)
+__pycache__/
+*.pyc

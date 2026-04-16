@@ -1,0 +1,10 @@
+---
+description: 5 слайдов мини-през Cleverence — маркетинговый каркас (Hook→…→CTA)
+alwaysApply: true
+---
+
+Мини-презентации Cleverence: **ровно 5 слайдов** + FIN. Два формата (плашки и сценарий чуть различаются): **совет** — *Hook → Problem → Stakes → Fix → Next step*; **кейс** — *Case study → Challenge → Solution → Result → Next step* (плашки без артикля THE, см. таблицу в Remotion). Подробности: `E:\Cursor\APPS\Remotion\.cursor\rules\cleverence-marketing-5-slide-mini.mdc`.
+
+Тексты слайдов: у длинного тире (—) обязательны пробелы; после правок в Remotion запускать **`npm run check:em-dash-spaces`** из `E:\Cursor\APPS\Remotion`.
+
+EN-кейсы по ссылке: **тексты с опоры на страницу**, **простой английский** (короткие фразы, без усложнённых оборотов). Подробно: `E:\Cursor\APPS\Remotion\.cursor\rules\cleverence-en-page-copy-simple.mdc`.

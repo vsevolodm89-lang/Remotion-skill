@@ -1,0 +1,26 @@
+Кейс Почта России (5×6 c + FIN при сборке в Remotion). Тексты с опоры на страницу; дуга case study.
+
+Источник: https://www.cleverence.ru/projects/automation/pochta-rossii-skorost-tochnost-i-uverennost/
+H1 на странице: Почта России. Скорость, точность и уверенность
+
+Плашки (RU): КЕЙС | ВЫЗОВ | РЕШЕНИЕ | РЕЗУЛЬТАТ | ДАЛЬШЕ
+
+01 КЕЙС | АВТОМАТИЗАЦИЯ / инвентаризаций / в ПОЧТе РОССИИ
+02 ВЫЗОВ | БУМАГА / И EXCEL / НЕ УСПЕВАЛИ
+03 РЕШЕНИЕ | ПЕРЕСЧЁТ / НА ТСД / СВЯЗЬ С 1С
+04 РЕЗУЛЬТАТ | БЫСТРЕЕ / ТОЧНЕЕ / СПОКОЙНЕЕ
+05 ДАЛЬШЕ | ВСЯ / ИСТОРИЯ / НА САЙТЕ
+   абзац заканчивается названием видео в кавычках, без www.cleverence.ru в той же строке
+
+Длинное тире (—) в текстах слайдов — с пробелами с обеих сторон.
+
+Страница для ссылки в посте:
+https://www.cleverence.ru/projects/automation/pochta-rossii-skorost-tochnost-i-uverennost/
+
+3-я строка заголовка: шрифт UraBumBum SP — файл `fonts/UraBumBumSP.otf`, подключение в `pochtaUraBumBumFont.css`.
+
+Логотип RU в углу слайдов: ../IMG/Cleverence-logo-rus.png (импорт в cleverenceSitePresStyles.tsx). Исходный файл с кириллической «С» в слове Cleverence переименован в это имя для стабильных путей.
+
+FIN для рендера в Remotion: `E:\Cursor\2026_04_13 TSX RU\VID` (скрипт `sync-pochta-ru-case-fin-to-public.mjs` → `public/pochta-ru-case-fin.mp4`).
+
+Синхронизация с Remotion: при переносе в E:\Cursor\APPS\Remotion скопируйте эту папку и ../IMG в src и запустите npm run check:em-dash-spaces из проекта Remotion.

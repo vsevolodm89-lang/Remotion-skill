@@ -1,0 +1,18 @@
+ApmgCaseEnMini — жанр case study (5×6 c + FIN). Тексты с опоры на страницу кейса (заголовок H1 и смысл материала); только имя APMG, без расшифровки.
+
+Источник: https://www.cleverence.com/projects/warehouse/successful-case-apmg-warehouse-transformation
+H1: APMG Accelerates Order Processing Speed by 3X with Cleverence
+
+Плашки (без артикля): CASE STUDY | CHALLENGE | SOLUTION | RESULT | NEXT STEP
+
+01 CASE STUDY | APMG / 3X FASTER / ORDERS
+02 CHALLENGE | SLOW / ORDER / FLOW
+03 SOLUTION | APMG / ROLLED OUT / CLEVERENCE
+04 RESULT | 3X / ORDER / SPEED
+05 NEXT STEP | READ / FULL / STORY
+   (без URL на слайде — ссылка крепится к посту)
+
+Длинное тире (—) в текстах слайдов — с пробелами с обеих сторон.
+
+Страница для ссылки в посте:
+https://www.cleverence.com/projects/warehouse/successful-case-apmg-warehouse-transformation
